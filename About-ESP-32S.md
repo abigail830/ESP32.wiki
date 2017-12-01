@@ -32,3 +32,17 @@ root@octopi:/home/p> i# **rshell --buffer-size=30 -p /dev/ttyUSB0**
 * sudo apt-get install python-pip
 * pip install adafruit-ampy （sometimes not work which saying no package, but actually its a network problem)
 * ampy --port /dev/ttyUSB0 run/put/get/rm/ls [script name]
+
+## Helpful page
+ESP-32:
+   * https://techtutorialsx.com/2017/09/01/esp32-micropython-http-webserver-with-picoweb/
+   * https://www.rototron.info/raspberry-pi-esp32-micropython-tutorial/
+   * http://docs.micropython.org/en/latest/esp8266/esp8266/tutorial/repl.html
+   * http://micropython.org/download#esp8266
+   * https://github.com/dhylands/rshell
+   * https://github.com/micropython/webrepl
+   * http://micropython.org/webrepl/
+
+Regex:
+   * http://rubular.com/r/u1k4Mkqbvp
+   * https://docs.python.org/3/howto/regex.html
