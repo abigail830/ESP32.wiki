@@ -28,6 +28,10 @@ root@octopi:/home/p> i# **rshell --buffer-size=30 -p /dev/ttyUSB0**
 > Type "help()" for more information.
 > 
 
+## install picoweb
+* import upip
+* upip.install('picoweb')
+
 ## Upload file
 * sudo apt-get install python-pip
 * pip install adafruit-ampy （sometimes not work which saying no package, but actually its a network problem)
